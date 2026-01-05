@@ -1,0 +1,398 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+      font-family: "BBH Bogle", sans-serif;
+}
+
+
+.navbar {
+    width: 100%;
+    background: black;
+    color: white;
+    padding: 16px 0;
+}
+
+.nav-container {
+    width: 100%;
+    padding: 0 10vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 600;
+    
+    letter-spacing: 0.5px;
+}
+
+
+
+.alg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.alg .cake-btn{
+    margin-left: 2vw;
+}
+.nav-links {
+    display: flex;
+    
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 18px;
+    position: relative;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 1.5px;
+    background: #333;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #000;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+
+
+.hero{
+    background: url(burgerbg.jpg) no-repeat center/cover;
+    width: 100%;
+    height: 94vh;
+}
+.hero .text{
+    text-align: center;
+    padding-top: 11%;
+    padding-left: 45%;
+}
+
+.hero .text h1{
+    line-height: 7vw;
+    font-size: 8vw;
+    color: white;
+    
+
+}
+.hero .text a{
+    margin-top: 3vw;
+    
+
+}
+
+
+.cake-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 34px;
+    background: black;
+    color: #fdfdfd;
+    font-size: 16px;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 10px 25px rgba(170, 160, 163, 0.959);
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.cake-btn .icon {
+    font-size: 20px;
+    transform: translateX(0);
+    transition: transform 0.4s ease;
+}
+
+.cake-btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.35);
+    transform: skewX(-25deg);
+    transition: left 0.6s ease;
+}
+
+.cake-btn:hover {
+    background: white;
+    color: black;
+    box-shadow: 0 15px 35px rgba(255, 255, 255, 0.849);
+    transform: translateY(-3px);
+}
+
+.cake-btn:hover::before {
+    left: 140%;
+}
+
+.cake-btn:hover .icon {
+    transform: translateX(6px) rotate(8deg);
+}
+
+.cake-btn:active {
+    transform: scale(0.95);
+}
+
+
+.content-1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  background: #000;
+  height: 90vh;
+}
+
+.burger-section {
+  width: 80%;
+  height: 80vh;
+  display: flex;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.burger-left {
+  width: 50%;
+  background: url("burge2.jpg") center / cover no-repeat;
+}
+.burger-left-2 {
+  width: 50%;
+  background: url("max.jpg") center / cover no-repeat;
+}
+.burger-right {
+  width: 50%;
+  padding: 60px;
+  overflow-y: auto;
+}
+
+.burger-right h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  margin-bottom: 25px;
+  color: #000;
+}
+
+.burger-right p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 900px) {
+  .burger-section {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .burger-left,
+  .burger-right {
+    width: 100%;
+  }
+
+  .burger-left {
+    height: 300px;
+  }
+
+  .burger-right {
+    padding: 40px 30px;
+  }
+}
+
+
+
+
+
+.burger-container {
+  width: 80%;
+  height: 80vh;
+  background: 
+    linear-gradient(
+      to right,
+      rgba(0,0,0,0.1) 40%,
+      rgba(0,0,0,0.75) 65%,
+      rgba(0,0,0,0.9) 100%
+    ),
+    url("burge1.jpg") center / cover no-repeat;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.content-right {
+  width: 45%;
+  padding: 60px;
+  color: #fff;
+}
+
+.content-right h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.content-right p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #e0e0e0;
+  margin-bottom: 18px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 34px;
+  border: 1px solid #ffb703;
+  color: #ffb703;
+  text-decoration: none;
+  border-radius: 30px;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #ffb703;
+  color: #000;
+}
+
+@media (max-width: 900px) {
+  .burger-container {
+    width: 95%;
+    height: auto;
+  }
+
+  .content-right {
+    width: 100%;
+    padding: 40px 30px;
+  }
+}
+
+.content-2{
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  background: #000;
+  height: 90vh;
+}
+
+
+.burger-container-2 {
+  width: 80%;
+  height: 80vh;
+  background: 
+    linear-gradient(
+      to right,
+      rgba(0,0,0,0.1) 40%,
+      rgba(0,0,0,0.75) 65%,
+      rgba(0,0,0,0.9) 100%
+    ),
+    url("atco.jpg") center / cover no-repeat;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+
+
+.footer {
+  background: #0d0d0d;
+  color: #ccc;
+  padding: 70px 0 0;
+  margin-top: 80px;
+}
+
+.footer-container {
+  width: 80%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 50px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+  color: #fff;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.footer-col h3 {
+  font-size: 22px;
+}
+
+.footer-col h4 {
+  font-size: 16px;
+}
+
+.footer-col p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #aaa;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  color: #aaa;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #ffb703;
+}
+
+.footer-bottom {
+  margin-top: 60px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  text-align: center;
+  padding: 25px 0;
+  font-size: 13px;
+  color: #777;
+}
+
+@media (max-width: 900px) {
+  .footer-container {
+    width: 90%;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
